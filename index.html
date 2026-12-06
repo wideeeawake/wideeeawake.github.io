@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Yu</title>
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABmJLR0QA/wD/AP+gvaeTAAAD+klEQVR4nO2by0sVcRTHP/dhlqKQgpq26EFBZf9ARauKguhF6yArKHotrDaFbQI31UKpaBMtWiS0jSKoICjLFr1wEUFPe5iBYZreuaO2OSM/buO9M3Nn5jfX8QuH0cud+Z3v+Z055/c753dhFlqxVySWqAFGgGFgvi4lkroGBk4AaaAMaNWohxYsAwxgUiQDLNWtVJh4mGMAA3igW6mwcBAYV8hbMg4c0K1c0FgJjNmQVz1htW4lg0I18A7I5jFAFngLVOlW1m8kgdsS7KYjrwbEe0BKt9J+4kKBmbfzhPO6lfYLbdMEvUIyDpzRrXyxOA5MeCCvGuGUbhJe0VIkeUsmgEO6ybjFHo9un88I+3WTcop9PpNXX4cW3eQK4axPbp/PE9p0k7RDCrgKmAGSt8QErstOMhKoAO7kbG6CFgO4H4UVYw3QEzJ51QgvgTpd5JuBLw6Xt0FJRnRoDpv8VilnuVneBiVZYBTYFQbxhBLpg4z2XiTwDJGW6BtGpPcqJnAtiAxRCdzVFOzcilVe8y1DVAPPNQc7t5IBnvlhhErgcYnMvJ0n9BRjhHnA0xKbeTsjdANz3ZJPAF0lTl41wk3h5BhtEY/2bsUETjslvz6COd4PmQDWFSJfAXycYbOvesEHiW1TyC09nwM2RWmr6SOSktXSahtODQy1QJ+XiFliGAWagEFy2uNHNbfLw0IKOGL9o3rAd6BBj06h45t4wdSMr4gReYBGYDmKATbIoicuyAAbUQyw2O1KqcSRABahGKBBzurEBWXAAhQDVMfQA2pRDNAnK6W4YBL4jWKArzEzgAG8RzHAqxjGgG6U934O8CsKnZaQMCwxwLA8wABuyXWmw5Biz39cFwJ/Q9iW5mudB9FWz5URaxlsh2MBd3ucFFeDLMCawOF87pGQNncQRsgAnyT9TPedQeBzQLVIE7jiZL2TAC773P4ypby+pEC1KSvfeeLjJFg8Lrld7O2UzFDMbGSkANEqKXd3AQOY0uRMASflWG2x4w8AO9wQV1Ej1dR+CVD5zvmqg5rAkByQtPr3aeC1AwO8UEp19cBFeZbp0BhjousP0d2XH2OkgS1Au7Sc/tgMPCwEO4BtQLlyf1LePydunRV3VatT5cB2oBN4I2Pl3jckurUDm8Ooa6ZkdhsKLKAqJO+6PSrbJfdOhyoZuy6q54pTcrZvwGNqM4CfcjQukgTtkJbmQ6cEUD8iuSnP6gDW+m0MLzWAtASnJnHBRjmjswZYJfsKQ65+wnpmBuiVVNkrO9l+5Rr4rrZbmR0rM+g6JTaWs3zudkvGS6SsV/5O5kT7MGG3fa+3+Swv4tAIyYtZA+hWQDe8xIAbcoYginikW4GSwz8nEwY7K+vnfwAAAABJRU5ErkJggg==">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cstyle%3Epath%7Bfill:#000;stroke:#000%7D%40media (prefers-color-scheme:dark)%7Bpath%7Bfill:#fff;stroke:#fff%7D%7D%3C/style%3E%3Cpath stroke-width='2' stroke-linejoin='round' d='M50 3C46 12 37 22 25 32C11 43 3 52 3 63C3 75 13 82 25 82C33 82 40 79 45 73C46 83 38 89 20 90L20 97L80 97L80 90C62 89 54 83 55 73C60 79 67 82 75 82C87 82 97 75 97 63C97 52 89 43 75 32C63 22 54 12 50 3Z'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style>
+/* VOICE: quiet, personal, a little wry
+   IDEA: a footnoted page; every link is a numbered note
+   PICTURE: the name itself, white on a solid blue block
+   COLOUR and TYPE: white, near-black, one blue; Helvetica Neue
+   LAYOUT: narrow left column, generous air, version stamp at the foot */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1115);--ink:light-dark(#1d1d1f,#e9e9ec);--blue:light-dark(#0d4a9e,#6ea3ff);--box:light-dark(#0d4a9e,#1f5fc4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(17px,1.15vw + 12px,22px)/1.47 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.15em}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:2px}
+sup{font-size:.62em;line-height:0;vertical-align:.72em;margin-left:.04em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+main{padding:clamp(9px,1.4vw,22px) clamp(12px,2vw,32px) 48px}
+.name{display:inline-block;margin:0;background:var(--box);color:#fff;font-weight:500;font-size:1.47em;line-height:1;letter-spacing:-.01em;padding:.2em .3em .22em}
+.name a{color:#fff}
+.name a:hover{text-decoration:none}
+.name sup{font-size:.6em;vertical-align:.62em}
+.copy{max-width:16.4em;margin-top:3.6em}
+.copy p{margin:0 0 1.47em}
+.stamp{margin-top:5.6em}
+</style>
+<main>
+  <h1 class="name"><a href="#">Thomas Yu<sup>0</sup></a></h1>
+
+  <div class="copy">
+    <p>I&rsquo;m interested in a few things. To start, I&rsquo;ve made <a href="#">this<sup>1</sup></a>, <a href="#">this<sup>2</sup></a>, and <a href="#">that<sup>3</sup></a>.</p>
+
+    <p>Big reader? Try <a href="#">this<sup>4</sup></a>, <a href="#">that<sup>5</sup></a>, <a href="#">that<sup>6</sup></a>, and <a href="#">this<sup>7</sup></a>. If I haven&rsquo;t lost you yet, there&rsquo;s <a href="#">this<sup>8</sup></a> and <a href="#">this<sup>9</sup></a> as well.</p>
+
+    <p>And, for good measure, I&rsquo;ll bring <a href="#">this<sup>10</sup></a> out from the archive.</p>
+  </div>
+
+  <p class="stamp">Current interest: <a href="#">v.12.05.2026</a></p>
+</main>
+
+</body>
+</html>
