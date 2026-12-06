@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Yu</title>
+<style>
+/* VOICE: quiet, personal, a little wry
+   IDEA: a footnoted page; every link is a numbered note
+   PICTURE: the name itself, white on a solid blue block
+   COLOUR and TYPE: white, near-black, one blue; Helvetica Neue
+   LAYOUT: narrow left column, generous air, version stamp at the foot */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1115);--ink:light-dark(#1d1d1f,#e9e9ec);--blue:light-dark(#0d4a9e,#6ea3ff);--box:light-dark(#0d4a9e,#1f5fc4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(17px,1.15vw + 12px,22px)/1.47 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.15em}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:2px}
+sup{font-size:.62em;line-height:0;vertical-align:.72em;margin-left:.04em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+main{padding:clamp(9px,1.4vw,22px) clamp(12px,2vw,32px) 48px}
+.name{display:inline-block;margin:0;background:var(--box);color:#fff;font-weight:500;font-size:1.47em;line-height:1;letter-spacing:-.01em;padding:.2em .3em .22em}
+.name a{color:#fff}
+.name a:hover{text-decoration:none}
+.name sup{font-size:.6em;vertical-align:.62em}
+.copy{max-width:16.4em;margin-top:3.6em}
+.copy p{margin:0 0 1.47em}
+.stamp{margin-top:5.6em}
+</style>
+<main>
+  <h1 class="name"><a href="#">Thomas Yu<sup>0</sup></a></h1>
+
+  <div class="copy">
+    <p>I&rsquo;m interested in a few things. To start, I&rsquo;ve made <a href="#">this<sup>1</sup></a>, <a href="#">this<sup>2</sup></a>, and <a href="#">that<sup>3</sup></a>.</p>
+
+    <p>Big reader? Try <a href="#">this<sup>4</sup></a>, <a href="#">that<sup>5</sup></a>, <a href="#">that<sup>6</sup></a>, and <a href="#">this<sup>7</sup></a>. If I haven&rsquo;t lost you yet, there&rsquo;s <a href="#">this<sup>8</sup></a> and <a href="#">this<sup>9</sup></a> as well.</p>
+
+    <p>And, for good measure, I&rsquo;ll bring <a href="#">this<sup>10</sup></a> out from the archive.</p>
+  </div>
+
+  <p class="stamp">Current interest: <a href="#">v.12.05.2026</a></p>
+</main>
+
+</body>
+</html>
